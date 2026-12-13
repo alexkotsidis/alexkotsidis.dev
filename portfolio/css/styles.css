@@ -183,7 +183,7 @@
         --about-h2: #eeb012;
         --background-color: #eeecec; 
         --second-background-color: #f5f5f5;
-        --text-color: #eeecec;
+        --text-color: #f5f5f5;
         --link-color: #1a56d7; 
         --link-color-hover: #1e4887; 
         --link-visited: #5e7c91;
@@ -218,6 +218,7 @@ html, body {
     scroll-behavior: smooth;
     will-change: transform;
     scroll-padding: 9rem;
+    text-align:center;
 }
 html {
     font-size: var(--font-size);
@@ -450,17 +451,15 @@ img[src="portfolio/assets/images/logo.webp"] {
 }
 /* #endregion */
 /* #region PROJECTS*/
-#projects h3 {
-    width: 100%;
-    text-align: center; 
-    font-size: 2rem; 
-    color: var(--text-color); 
-    margin: 10rem 0.2rem 10rem 0.2rem;
-    padding: 0;
+#h3 {
+    text-align: center;
+    margin: 1rem;
+    font-size: 2rem;
+    background-color: var(--background);
+    text-decoration: underline var(--secondary-color);
+    color: var(--text-color);
 }
-#projects h3::first-letter {
-    color: var(--about-h2);
-}
+
 #projects {
     display: flex;
     flex-wrap: wrap;
