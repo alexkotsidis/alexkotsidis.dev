@@ -459,9 +459,16 @@ img[src="portfolio/assets/images/logo.webp"] {
     text-decoration: underline var(--secondary-color);
     color: var(--text-color);
 }
+.project-container p {
+    padding: 5rem;
 
+}
+.project-container p:hover  {
+    padding: 5rem;
+    color: orange;
+    transition: transform 0.5s ease-in-out !important;
+}
 #projects {
-    display: flex;
     flex-wrap: wrap;
     justify-content: space-evenly;
     text-align: center;
@@ -507,6 +514,7 @@ img[src="portfolio/assets/images/logo.webp"] {
     image-rendering: crisp-edges;
     filter: blur(0);
 }
+
 /* #endregion */
 /* #region CONTACT*/
 #contact {
