@@ -1,7 +1,6 @@
 # About
 
-Hello, I am an Aspiring Junior Web Developer!
-Here you can find my portfolio website in its early stages. Feel free to report any issues or bugs!
+My portfolio website in its early stages. Feel free to report any issues or bugs!
 
 ## License
 
