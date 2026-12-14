@@ -457,10 +457,10 @@ img[src="portfolio/assets/images/logo.webp"] {
     font-size: 2rem;
     background-color: var(--background);
     text-decoration: underline var(--secondary-color);
-    color: var(--text-color);
 }
 .project-container p {
     padding: 5rem;
+    color: var(--projects-color);
 
 }
 .project-container p:hover  {
@@ -475,7 +475,12 @@ img[src="portfolio/assets/images/logo.webp"] {
     background-color: var(--soon);
     padding: 1.5rem;
 }
-
+#projects h3 {
+    margin: 1rem;
+    padding: 1rem;
+    font-size: 2rem; 
+    color: var(--text-color);  
+}   
 .project-container { 
     display: flex;
     flex-direction: column; 
